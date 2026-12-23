@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 392" width="1000" height="392" font-family="Inter, Arial, Helvetica, sans-serif"><rect width="1000" height="392" fill="#fff"/><rect x="8" y="8" width="984" height="376" rx="14" fill="#f5f1fe" stroke="#f5f1fe" stroke-width="0"/>
+<text x="24.0" y="34.0" font-size="16" fill="#7049d0" text-anchor="start" font-weight="600">Why do the leaves not show the problem?</text>
+<text x="356.3" y="34.0" font-size="14" fill="#5d6679" text-anchor="start">It starts in the soil.</text>
+<rect x="20" y="48" width="314" height="324" rx="9" fill="#fff" stroke="#dbe1ea" stroke-width="1.2"/>
+<text x="36.0" y="74.0" font-size="15" fill="#1f2a3a" text-anchor="start" font-weight="600">The leaves show nothing</text>
+<text x="36.0" y="95.0" font-size="13.5" fill="#5d6679" text-anchor="start">No sign of the harm reaches them.</text>
+<rect x="30" y="110" width="294" height="60" rx="8" fill="#edf2fe" stroke="#edf2fe" stroke-width="0"/>
+<rect x="30" y="198" width="294" height="68" rx="8" fill="#e4f5f1" stroke="#e4f5f1" stroke-width="0"/>
+<text x="38.0" y="126.0" font-size="12.5" fill="#3a62d0" text-anchor="start">above</text>
+<text x="38.0" y="260.0" font-size="12.5" fill="#0c8070" text-anchor="start">below</text>
+<rect x="78" y="126" width="44" height="32" rx="5" fill="#1b2333" stroke="#1b2333" stroke-width="0"/>
+
+<text x="128.0" y="147.0" font-size="13" fill="#3a62d0" text-anchor="start" font-weight="600">water</text>
+<path d="M100 162 L100 224 L142 224" fill="none" stroke="#3a62d0" stroke-width="2.2"/>
+<path d="M142 224 L133.8 220.3 L133.8 227.7Z" fill="#3a62d0"/>
+<rect x="146" y="205" width="48" height="38" rx="6" fill="#fff" stroke="#0c8070" stroke-width="1.6"/>
+<rect x="153" y="212" width="10" height="10" rx="2" fill="#8fcabf" stroke="none" stroke-width="0"/>
+<rect x="153" y="225" width="10" height="10" rx="2" fill="#8fcabf" stroke="none" stroke-width="0"/>
+<rect x="165" y="212" width="10" height="10" rx="2" fill="#8fcabf" stroke="none" stroke-width="0"/>
+<rect x="165" y="225" width="10" height="10" rx="2" fill="#b06600" stroke="none" stroke-width="0"/>
+<rect x="177" y="212" width="10" height="10" rx="2" fill="#8fcabf" stroke="none" stroke-width="0"/>
+<rect x="177" y="225" width="10" height="10" rx="2" fill="#8fcabf" stroke="none" stroke-width="0"/>
+<text x="170.0" y="260.0" font-size="13" fill="#0c8070" text-anchor="middle" font-weight="600">harm</text>
+<path d="M198 224 L270 224 L270 180" fill="none" stroke="#98a2b3" stroke-width="2.2" stroke-dasharray="5 4"/>
+<path d="M262 168 L278 184" fill="none" stroke="#d03a5c" stroke-width="3.2"/>
+<path d="M278 168 L262 184" fill="none" stroke="#d03a5c" stroke-width="3.2"/>
+<rect x="253" y="120" width="34" height="40" rx="4" fill="#fff" stroke="#98a2b3" stroke-width="1.7"/>
+<path d="M260 130 L280 130" fill="none" stroke="#98a2b3" stroke-width="1.6"/>
+<path d="M260 139 L280 139" fill="none" stroke="#98a2b3" stroke-width="1.6"/>
+<path d="M260 148 L273 148" fill="none" stroke="#98a2b3" stroke-width="1.6"/>
+<text x="246.0" y="134.0" font-size="13" fill="#98a2b3" text-anchor="end" font-weight="600">sign</text>
+<text x="246.0" y="151.0" font-size="13" fill="#d03a5c" text-anchor="end" font-weight="600">missing</text>
+<path d="M30 282 L324 282" fill="none" stroke="#dbe1ea" stroke-width="1.2"/>
+<rect x="36" y="272" width="69.556640625" height="20" rx="10" fill="#e8ecf3" stroke="none" stroke-width="0"/>
+<text x="70.8" y="286.5" font-size="12.5" fill="#5d6679" text-anchor="middle" font-weight="600">Example</text>
+<text x="36.0" y="311.0" font-size="13.5" fill="#5d6679" text-anchor="start">Did</text>
+<text x="94" y="311" font-size="13" fill="#1b2333">watered a cactus every week</text>
+<text x="36.0" y="334.0" font-size="13.5" fill="#5d6679" text-anchor="start">Really</text>
+<text x="94.0" y="334.0" font-size="14" fill="#0c8070" text-anchor="start" font-weight="600">the roots rot</text>
+<text x="36.0" y="357.0" font-size="13.5" fill="#5d6679" text-anchor="start">Saw</text>
+<text x="94.0" y="357.0" font-size="14" fill="#3a62d0" text-anchor="start">nothing</text>
+<rect x="343" y="48" width="314" height="324" rx="9" fill="#fff" stroke="#dbe1ea" stroke-width="1.2"/>
+<text x="359.0" y="74.0" font-size="15" fill="#1f2a3a" text-anchor="start" font-weight="600">The leaves do not say why</text>
+<text x="359.0" y="95.0" font-size="13.5" fill="#5d6679" text-anchor="start">They droop, but the cause is not clear.</text>
+<rect x="353" y="110" width="294" height="60" rx="8" fill="#edf2fe" stroke="#edf2fe" stroke-width="0"/>
+<rect x="353" y="198" width="294" height="68" rx="8" fill="#e4f5f1" stroke="#e4f5f1" stroke-width="0"/>
+<text x="361.0" y="126.0" font-size="12.5" fill="#3a62d0" text-anchor="start">above</text>
+<text x="361.0" y="260.0" font-size="12.5" fill="#0c8070" text-anchor="start">below</text>
+<rect x="401" y="126" width="44" height="32" rx="5" fill="#1b2333" stroke="#1b2333" stroke-width="0"/>
+
+<text x="451.0" y="147.0" font-size="13" fill="#3a62d0" text-anchor="start" font-weight="600">water</text>
+<path d="M423 162 L423 224 L465 224" fill="none" stroke="#3a62d0" stroke-width="2.2"/>
+<path d="M465 224 L456.8 220.3 L456.8 227.7Z" fill="#3a62d0"/>
+<rect x="469" y="205" width="48" height="38" rx="6" fill="#fff" stroke="#0c8070" stroke-width="1.6"/>
+<rect x="476" y="212" width="10" height="10" rx="2" fill="#8fcabf" stroke="none" stroke-width="0"/>
+<rect x="476" y="225" width="10" height="10" rx="2" fill="#8fcabf" stroke="none" stroke-width="0"/>
+<rect x="488" y="212" width="10" height="10" rx="2" fill="#8fcabf" stroke="none" stroke-width="0"/>
+<rect x="488" y="225" width="10" height="10" rx="2" fill="#b06600" stroke="none" stroke-width="0"/>
+<rect x="500" y="212" width="10" height="10" rx="2" fill="#8fcabf" stroke="none" stroke-width="0"/>
+<rect x="500" y="225" width="10" height="10" rx="2" fill="#8fcabf" stroke="none" stroke-width="0"/>
+<text x="493.0" y="260.0" font-size="13" fill="#0c8070" text-anchor="middle" font-weight="600">harm</text>
+<path d="M521 224 L593 224 L593 164" fill="none" stroke="#3a62d0" stroke-width="2.2"/>
+<path d="M593 164 L589.3 172.2 L596.7 172.2Z" fill="#3a62d0"/>
+<rect x="576" y="120" width="34" height="40" rx="4" fill="#fff" stroke="#3a62d0" stroke-width="1.7"/>
+<path d="M583 130 L603 130" fill="none" stroke="#3a62d0" stroke-width="1.6"/>
+<path d="M583 139 L603 139" fill="none" stroke="#3a62d0" stroke-width="1.6"/>
+<path d="M583 148 L596 148" fill="none" stroke="#3a62d0" stroke-width="1.6"/>
+<rect x="580" y="143" width="26" height="10" rx="2" fill="#fff" stroke="#d03a5c" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="569.0" y="134.0" font-size="13" fill="#3a62d0" text-anchor="end" font-weight="600">sign</text>
+<text x="569.0" y="151.0" font-size="13" fill="#d03a5c" text-anchor="end" font-weight="600">no cause</text>
+<path d="M353 282 L647 282" fill="none" stroke="#dbe1ea" stroke-width="1.2"/>
+<rect x="359" y="272" width="69.556640625" height="20" rx="10" fill="#e8ecf3" stroke="none" stroke-width="0"/>
+<text x="393.8" y="286.5" font-size="12.5" fill="#5d6679" text-anchor="middle" font-weight="600">Example</text>
+<text x="359.0" y="311.0" font-size="13.5" fill="#5d6679" text-anchor="start">Did</text>
+<text x="417" y="311" font-size="13" fill="#1b2333">watered a fern every day</text>
+<text x="359.0" y="334.0" font-size="13.5" fill="#5d6679" text-anchor="start">Really</text>
+<text x="417.0" y="334.0" font-size="14" fill="#0c8070" text-anchor="start" font-weight="600">the roots cannot breathe</text>
+<text x="359.0" y="357.0" font-size="13.5" fill="#5d6679" text-anchor="start">Saw</text>
+<text x="417.0" y="357.0" font-size="14" fill="#3a62d0" text-anchor="start" font-style="italic">drooping leaves</text>
+<rect x="666" y="48" width="314" height="324" rx="9" fill="#fff" stroke="#dbe1ea" stroke-width="1.2"/>
+<text x="682.0" y="74.0" font-size="15" fill="#1f2a3a" text-anchor="start" font-weight="600">The harm comes after the sign</text>
+<text x="682.0" y="95.0" font-size="13.5" fill="#5d6679" text-anchor="start">The leaves look good before it happens.</text>
+<rect x="676" y="110" width="294" height="60" rx="8" fill="#edf2fe" stroke="#edf2fe" stroke-width="0"/>
+<rect x="676" y="198" width="294" height="68" rx="8" fill="#e4f5f1" stroke="#e4f5f1" stroke-width="0"/>
+<text x="684.0" y="126.0" font-size="12.5" fill="#3a62d0" text-anchor="start">above</text>
+<text x="684.0" y="260.0" font-size="12.5" fill="#0c8070" text-anchor="start">below</text>
+<rect x="724" y="126" width="44" height="32" rx="5" fill="#1b2333" stroke="#1b2333" stroke-width="0"/>
+
+<text x="774.0" y="147.0" font-size="13" fill="#3a62d0" text-anchor="start" font-weight="600">water</text>
+<path d="M746 162 L746 224 L830 224" fill="none" stroke="#3a62d0" stroke-width="2.2"/>
+<path d="M746 224 L900 224" fill="none" stroke="#3a62d0" stroke-width="2.2"/>
+<path d="M900 224 L891.8 220.3 L891.8 227.7Z" fill="#3a62d0"/>
+<rect x="904" y="205" width="48" height="38" rx="6" fill="#fff" stroke="#0c8070" stroke-width="1.6"/>
+<rect x="911" y="212" width="10" height="10" rx="2" fill="#8fcabf" stroke="none" stroke-width="0"/>
+<rect x="911" y="225" width="10" height="10" rx="2" fill="#8fcabf" stroke="none" stroke-width="0"/>
+<rect x="923" y="212" width="10" height="10" rx="2" fill="#8fcabf" stroke="none" stroke-width="0"/>
+<rect x="923" y="225" width="10" height="10" rx="2" fill="#b06600" stroke="none" stroke-width="0"/>
+<rect x="935" y="212" width="10" height="10" rx="2" fill="#8fcabf" stroke="none" stroke-width="0"/>
+<rect x="935" y="225" width="10" height="10" rx="2" fill="#8fcabf" stroke="none" stroke-width="0"/>
+<text x="928.0" y="260.0" font-size="13" fill="#0c8070" text-anchor="middle" font-weight="600">harm</text>
+<path d="M836 224 L836 164" fill="none" stroke="#3a62d0" stroke-width="2.2"/>
+<path d="M836 164 L832.3 172.2 L839.7 172.2Z" fill="#3a62d0"/>
+<rect x="819" y="120" width="34" height="40" rx="4" fill="#fff" stroke="#3a62d0" stroke-width="1.7"/>
+<path d="M826 130 L846 130" fill="none" stroke="#3a62d0" stroke-width="1.6"/>
+<path d="M826 139 L846 139" fill="none" stroke="#3a62d0" stroke-width="1.6"/>
+<path d="M826 148 L839 148" fill="none" stroke="#3a62d0" stroke-width="1.6"/>
+<text x="860.0" y="134.0" font-size="13" fill="#3a62d0" text-anchor="start" font-weight="600">sign</text>
+<text x="860.0" y="151.0" font-size="13" fill="#3a62d0" text-anchor="start">looks good</text>
+<text x="894.0" y="214.0" font-size="13" fill="#d03a5c" text-anchor="end" font-weight="600">later</text>
+<path d="M676 282 L970 282" fill="none" stroke="#dbe1ea" stroke-width="1.2"/>
+<rect x="682" y="272" width="69.556640625" height="20" rx="10" fill="#e8ecf3" stroke="none" stroke-width="0"/>
+<text x="716.8" y="286.5" font-size="12.5" fill="#5d6679" text-anchor="middle" font-weight="600">Example</text>
+<text x="682.0" y="311.0" font-size="13.5" fill="#5d6679" text-anchor="start">Did</text>
+<text x="740" y="311" font-size="13" fill="#1b2333">watered with plant food</text>
+<text x="682.0" y="334.0" font-size="13.5" fill="#5d6679" text-anchor="start">Really</text>
+<text x="740.0" y="334.0" font-size="14" fill="#0c8070" text-anchor="start" font-weight="600">salt later burns the roots</text>
+<text x="682.0" y="357.0" font-size="13.5" fill="#5d6679" text-anchor="start">Saw</text>
+<text x="740.0" y="357.0" font-size="14" fill="#3a62d0" text-anchor="start" font-style="italic">new green leaves</text><g transform="translate(99 142) scale(0.9)" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M0 -11 C5 -4 8 0 8 4 A8 8 0 0 1 -8 4 C-8 0 -5 -4 0 -11Z"/></g><g transform="translate(422 142) scale(0.9)" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M0 -11 C5 -4 8 0 8 4 A8 8 0 0 1 -8 4 C-8 0 -5 -4 0 -11Z"/></g><g transform="translate(745 142) scale(0.9)" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M0 -11 C5 -4 8 0 8 4 A8 8 0 0 1 -8 4 C-8 0 -5 -4 0 -11Z"/></g></svg>

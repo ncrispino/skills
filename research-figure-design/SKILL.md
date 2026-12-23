@@ -7,22 +7,24 @@ description: Design publication-quality SVG figures for academic papers, grant p
 
 Design crisp, publication-quality SVG figures for research artifacts of any kind — papers, proposals, talks, posters, blog posts. Works across subfields; nothing about the workflow assumes a specific domain.
 
-The skill has four pieces:
+The skill has five pieces:
 
-1. A **workflow** that goes: get a reference and the story → sketch 3–5 candidates in an HTML viewer → iterate on the chosen one with a render-and-look loop → export.
-2. **Design principles** (one concept per panel, show-don't-tell, color semantics, tight bounds, cross-panel alignment).
-3. **A library of building-block patterns** (hub-and-spokes, ✗/✓ comparisons, chain-of-icons, donut gauges, per-category bars, stacked-card icon, etc.).
-4. A **self-improvement loop** — at the end of every session, propose 1–3 short principles to add to this SKILL.md based on what the user chose and what they pushed back on. The skill should drift toward this user's aesthetic over time.
+1. A **workflow**: get the story, sketch 3 real layouts, iterate on the chosen one with a render-and-look loop, export.
+2. **Design principles**: show the thing, one meaning per color, general case before example, mark the problem.
+3. A **helper library**, `scripts/figlib.py`, that measures every piece of text, so nothing runs out of its box.
+4. **Finished examples** in `references/examples/`, made with the user over many rounds. Start from the closest one.
+5. A **self-improvement loop**: learned preferences go in the last section.
 
 ## The non-negotiable habit: render and look
 
 Render the SVG to a PNG and look at it before showing the user. Always. Most figure problems — overflow, misaligned labels, chips poking out of panels, glyphs that render strangely, overlapping shapes — are invisible in raw SVG and immediate in the rendered image. The cost is one bash call.
 
 ```bash
-python scripts/render_svg.py figure.svg
+python make_figure.py                    # a script using figlib: writes SVG, PNG and PDF
+python scripts/render_svg.py figure.svg  # for an SVG written by hand
 ```
 
-That writes `figure.png` (~2000px wide) next to the input. Open it with the file tool, scan it, then iterate. Do this every time you change the SVG — not just at the end. When the figure is final, the same script produces a vector PDF and a hi-res PNG (see "Export").
+With figlib, fix every `WARNING` first (text too wide, off the canvas, too small to print), then look. The render script writes `figure.png` (~2000px wide) next to the input. Open it with the file tool, scan it, then iterate. Do this every time you change the SVG — not just at the end. When the figure is final, the same script produces a vector PDF and a hi-res PNG (see "Export").
 
 ## Workflow
 
@@ -36,24 +38,20 @@ Two things to extract from the user before drawing anything. Skipping either is 
 
 Until you can write those three bullets in plain language, don't draw.
 
-### Phase 2 — Sketch 3–5 candidates in an HTML viewer
+### Phase 2 — Three real layouts, not rough sketches
 
-This is the most important deliverable of the early session. Don't commit to one design before the user sees options. Build a single HTML file with 3–5 low-fidelity SVG sketches, each annotated with what it emphasizes. Examples of candidates to include:
+Don't commit to one design before the user sees options. Make **three layouts that differ in structure**, each with the real content in it, and say in one line what each is best at and which you would pick. Send them as images, because the user is often on a phone. `references/viewer_template.html` puts candidates in one page when they are on a computer.
 
-- **Pipeline** — left-to-right panels with arrows between them, each panel one phase.
-- **Quadrant / 2-axis chart** — for "position our work relative to prior work."
-- **Stack / layered** — for "the same idea operating at multiple scales (foundation → agent, single-cell → tissue, etc.)."
-- **Hub / radial** — for "combine N inputs into a single object."
-- **Running example with two outcomes** — single concrete scenario with red (problem) and green (solution) branches.
-- **Lettered panels (a/b/c/d/e)** — paper-figure style for "here are several conditions/scenarios."
-- **Method-dominant** — big central method panel flanked by smaller setup / result panels.
-- **Two-axis grid** — for "conditions × methods" comparisons.
+Structures to choose from:
 
-Each sketch should be small and quick — under 30 lines of SVG. Put them in the same HTML file with short captions describing what each emphasizes. Then present the HTML and let the user choose a direction.
+- **Columns, read top to bottom.** One example per column, the same rows in each. Best for "several problems, one example each". See `overview_columns.svg`.
+- **Type panels.** One question on top, one panel per answer, general case then example. Best for "this problem has three types". See the `types_*` files.
+- **Worked grid.** Rows are cases, columns are steps, one conclusion at the bottom. See `worked_example_grid.svg`.
+- **Framework plus open questions.** Boxes inside a dashed frame, small pictures below. See `framework_and_questions.svg`.
+- **Case study with real output.** Real terminal text on one side, real records on the other. See `case_study_real_output.svg`.
+- Pipeline, layered stack, hub, two-axis chart, conditions × methods grid.
 
-The HTML template at `references/viewer_template.html` is a good starting point: title bar at top, sticky navigation chips, one card per candidate with badge + heading + figure-wrap. Each card holds an SVG.
-
-This step is non-optional even when the user seems to want one specific thing. Almost every time, seeing the alternatives reveals that the user's first instinct wasn't quite what they wanted.
+Skip this step for a change to an existing figure, or when the user names the layout.
 
 ### Phase 3 — Iterate on the chosen design
 
@@ -64,10 +62,12 @@ Once the user picks a direction, build out the chosen sketch with real content. 
 3. Read the PNG yourself.
 4. Note overflow, misalignment, weird glyphs, overlap, or aesthetic issues.
 5. Fix those silently (don't show the user an obviously-broken render).
-6. Show the user the result; tell them what changed and what you noticed.
+6. Show the user the result, say what changed point by point against their feedback, and name any weak spot you see.
 7. Repeat.
 
 When the user gives multiple fixes in one message, batch them — apply all of them, render once, show one updated PNG. Not five.
+
+When the user says a part is "confusing" or "weird", replace its structure. Rewording or restyling the same idea rarely fixes it.
 
 When you're unsure between two paths ("should this example be code review or citation? should the bar chart show reduction or remaining?"), don't guess. Offer 2–3 short options as text, let the user pick, then build.
 
@@ -89,35 +89,59 @@ Present all three with a one-line note on which to use for which purpose.
 
 ## Design principles
 
-**One concept per panel.** When a panel starts trying to do three things, split it or simplify. If the user asks to cram more in, ask which is most important and let the rest drop to a smaller area or appendix.
+**Show, don't tell.** This is the most common complaint about a first draft. If a panel is a box of sentences, draw the thing instead: the plant, the water, the roots. A label is 1 to 4 words. Boxes of text in a row are not a figure.
 
-**Show, don't tell.** Words almost always lose to visual elements:
+**Show the change itself.** An arrow pointing at something does not show that it changed. Draw it before and after, with the changed part in a different color.
 
-- Icons in place of nouns. A "transformer / neural network layer" can be a stack of horizontal bars; a "feature dictionary" can be a small grid of cells; a "cluster of neurons" can be a connected dot graph; an "agent trajectory" can be a user-bubble → gear → file → bubble linked with arrows; a "bundle of N existing things" can be four overlapping rectangles with `×N` on top.
-- Charts instead of bullet lists. Per-category outcomes → horizontal bars. Headline numbers → donut gauges. "We tested across N variants" → N dots clustered with `N/N`.
-- Color-coded chips encode a taxonomy. Each color carries meaning across the whole figure.
-- Vectors / arrows radiating into a central object encode "combine into one thing."
+**Show where the problem is.** Someone should be able to point at the problem. Mark it in red, and use red for nothing else. If something is missing, draw the gap as a dashed red box.
 
-**Color semantics.** Pick a palette and apply it consistently across the entire figure. The defaults below work well for technical subjects; adjust for your subfield's conventions (e.g., biology often uses tissue-specific palettes).
+**General case first, then one example.** For each type: its name, a plain one-line definition, a general picture, a quiet "Example" divider, then one concrete example. Never let the examples stand in for the types.
 
-| color | hex (stroke / fill) | meaning |
+**One question on top.** Types of a problem differ along one axis. Write that axis as a question ("Where did the error start?") and make each panel an answer. Draw the same picture in every panel, and vary only the part that defines the type.
+
+**Use the same pair of words everywhere.** For example, "Looks like: the model improved" against "Really: the test set got easier". The reader learns the pair once. Repeat it word for word in every figure of the paper.
+
+**No undefined symbols or terms.** "A", "X" or "the record" stops the reader. Say it in ordinary words, or define it inside the figure. No internal labels, such as case numbers.
+
+**Questions follow from what is on screen.** A question between two panels should be one a reader would ask at that point, and should not give away the answer.
+
+**Few arrows, one meaning each.** To show that something can see or covers an area, put both in the same shaded area rather than drawing an arrow. Don't reuse one icon for two meanings.
+
+**Examples must hold up.** Check each one: would this really happen, does it happen at once, and does it show this type and not another one? A flaw in the example gets noticed before the design does.
+
+**Color.** One meaning per color, across every figure of the paper. These are in `figlib.py`:
+
+| color | ink / tint | meaning |
 |---|---|---|
-| red / pink | `#c2455a` / `#fde7ec` | problem state, baseline, "before", negative outcome |
-| green | `#2e8b57` / `#e3f3ea` | solution state, our result, "after", positive outcome |
-| purple | `#6e4ea3` / `#ece4f6` | the method / object / thing the project contributes |
-| blue | `#3a6ea5` / `#e8f1fb` | data, foundational concepts, inputs |
-| amber | `#7a5410` / `#fbf0d7` | warnings, environmental pressure, external systems |
-| slate | `#5b6b87` | neutral labels, dividers, secondary text |
+| blue | `#3a62d0` / `#edf2fe` | what one side says or sees |
+| green | `#0c8070` / `#e4f5f1` | what really happened, or our method |
+| red | `#d03a5c` / `#fff0f3` | the problem, and nothing else |
+| amber, purple | `#b06600`, `#7049d0` | categories, or an outside cause |
+| ink, slate, line | `#1b2333`, `#5d6679`, `#dbe1ea` | text, secondary text, card outlines |
+| yellow | `#8a6d1a` / `#fff6d6` | placeholders only |
 
-**Tight bounds.** Every element fits inside its panel with ~10–14 px of margin. SVG transforms stack (panel translate → section translate → group translate), so it's easy to miscount and drop an element off the edge. After every layout change, render and inspect the borders. If you're tempted to push something past a panel edge, change the design — shorten a label, drop a subtitle, shrink a chip.
+A category's color goes on the background tint and the top heading. Inside the panel use the meanings above, or the figure turns into one flat color.
 
-**Cross-panel alignment.** Related elements across panels should sit at the same y (or x) coordinate. If the source-icon labels in panel 2 are at y=393, the corresponding gauge labels in panel 3 should also be at y=393. Costs nothing visually; makes the figure feel intentional. When the user says "align X with Y," compute exact coordinates — `panel_translate + section_translate + group_translate + element_y` — instead of eyeballing.
+**Clean style.** White cards on soft tints. No heavy outlines, solid header bars, shadows or gradients. A thick border only on the one thing that matters most. A pale strip for the wrong conclusion and a solid strip for the right one. Inter, with semibold for emphasis.
 
-**Use the user's actual vocabulary.** Don't invent generic terms. If they have specific method names, dataset names, or technical category definitions, use them verbatim. The figure should look like a person who is part of that subfield drew it.
+**Print size.** Draw on a 1000-unit canvas. At a 6.5 in text width, size 14 prints at 6.6 pt. Use 14 to 16, never below 12.5. Aim for a height of 300 to 550.
+
+**One thing per figure.** If a figure needs lettered panels that don't connect, merge them into one picture (a diagram can become the row labels of the examples) or split them. Titles and explanations belong in the LaTeX caption.
+
+**Tight bounds and alignment.** Matching elements across panels share the same x or y. Keep 10 to 14 units of margin.
+
+**The user's own vocabulary.** Use the names agreed on for types and methods, exactly.
 
 ## Building-block patterns
 
-A library of patterns that come up repeatedly. Reach for these first.
+Patterns that come up repeatedly. The first six are in the finished examples.
+
+- **Toy transcript** — "runs / sees / says" labels in slate, commands in mono, output in blue, speech in italics. Three or four lines.
+- **Conclusion strip** — a colored line along the bottom of a card: "Looks like: **…**", "Really: **…**".
+- **Two lanes** — one side above, the other below; an action goes down, a result comes back up.
+- **State grid** — a small grid of squares for "the state of something", with one square changed.
+- **Side-by-side claims** — two tinted areas with a small ≠, ? or = between matching rows, and the wrong or missing one in red.
+- **Fork** — one warning sign leading to three choices, each with its own icon and a short label.
 
 - **Pipeline of N panels** — equal-width rectangles, arrow between each pair, one concept per panel.
 - **Hub-and-spokes** — central circle with the unified object; chips on spokes for the inputs; colored arrows pointing inward. Two arrow styles (solid vs. dashed, full-color vs. red) can distinguish "combined into" vs. "orthogonalized against / contrasted with."
@@ -129,7 +153,20 @@ A library of patterns that come up repeatedly. Reach for these first.
 - **Per-category bars with baseline tick** — pink track + green "ours" bar + thin vertical slate tick marking the best baseline. Subtitle: *(longer = better →)*.
 - **2×2 quadrant** with axis labels at ends, prior work as gray dots, our work as a star in the target quadrant.
 
-`references/example_proposal_figure1.svg` is a concrete worked example that uses many of these patterns together. Read it when in doubt about how a pattern looks in practice.
+`references/example_proposal_figure1.svg` is an older, denser example. It is useful for hubs, gauges and bars. For overall style, follow `references/examples/`.
+
+## Tables
+
+- No vertical rules. Top, header and bottom rules, plus thin gray rules between rows when cells wrap. `references/latex_tables.tex` has the preamble and a template.
+- Word the cells of a column in parallel, as direct questions or short phrases.
+- Drop a table that repeats a figure. Drop a check-mark table where one column gets every check: it proves nothing.
+- A position paper often needs no results table. Show results next to the cases and put the full numbers in the appendix.
+
+## Placeholders and real data
+
+- When results don't exist yet, build the figure with marked yellow placeholders. Never put in made-up numbers or curves.
+- When a real output can be produced by running something, run it and quote it. Say in the caption what was planted or shortened.
+- Keep all figures and tables in one LaTeX package with a preview PDF, in paper order, and compile it after every change.
 
 ## Common pitfalls
 
@@ -182,10 +219,28 @@ If the user approves, edit `SKILL.md` to add them under the "User preferences (l
 
 ### User preferences (learned)
 
-*(This section is intentionally empty at install time. Entries get added over time based on the user's actual choices. Each entry should be a single short bullet.)*
+- Never put unpublished figures or their content in this public repo. Keep the layout and move the content to an unrelated topic first.
+- Prefers pictures over text, and simple over complete. Cut before adding.
+- Likes a unified format across the figures of one paper.
+- Likes the "Looks like / Really" pairing and the clear split between what is seen and what is true.
+- Dislikes solid header bars, heavy outlines, one-color panels and large operator symbols.
+- Dislikes abstract placeholders such as "says A, shows not A".
+- Wants each sub-type to look different at a glance, with the agreed name as its title.
+- Wants no internal case numbers in anything meant for the paper.
+- Reviews on a phone: send PNGs to look at, with the PDF for LaTeX beside them.
+- Wants options before big changes, but expects small fixes to be made directly.
 
 ## References
 
-- `references/example_proposal_figure1.svg` — a worked example: 3-panel proposal Figure 1 covering a benchmark, a method, and results. Useful concrete reference for the 3-panel layout, the hub diagram, ✗/✓ comparison pairs, per-category bars with baseline tick, and donut gauges. Open it when you want to see how a given pattern looks in practice. **This is one example, not a template** — many figures will use a different overall structure entirely.
-- `references/viewer_template.html` — minimal HTML template for the Phase-2 multi-candidate viewer. Drop your candidate SVGs in as cards.
-- `scripts/render_svg.py` — renders the SVG to PNG (default), PNG-hires, PDF, or all three.
+- `scripts/figlib.py` — measured text, cards, strips, chips, arrows, icons, palette and export. Use it for any new figure.
+- `references/examples/type_panels.py` — a short script to copy and adapt. Run it once to check that the setup works.
+- `references/examples/*.svg` — finished figures. The layouts and style come from real figures made with the user, but the content was replaced with an invented garden theme. Reuse the structure and style, not the content.
+  - `overview_columns.svg` — main figure: three problems, one example each, read top to bottom.
+  - `types_before_after.svg`, `types_two_lanes.svg`, `types_side_by_side.svg` — three types of a problem, in one shared format.
+  - `worked_example_grid.svg` — from what to worry about to a decision.
+  - `framework_and_questions.svg` — a framework, with open questions drawn as small pictures.
+  - `case_study_real_output.svg` — terminal output beside a log, with a marked placeholder. The output here is invented; in a paper, use real output.
+- `references/latex_tables.tex` — table template, light rules and placeholder commands.
+- `references/viewer_template.html` — one page for comparing candidates on a computer.
+- `references/example_proposal_figure1.svg` — older example with hub, gauges and bars.
+- `scripts/render_svg.py` — renders a hand-written SVG. Needs cairosvg.

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 356" width="1000" height="356" font-family="Inter, Arial, Helvetica, sans-serif"><rect width="1000" height="356" fill="#fff"/><rect x="8" y="8" width="984" height="340" rx="14" fill="#fff0f3" stroke="#fff0f3" stroke-width="0"/>
+<text x="24.0" y="34.0" font-size="16" fill="#cf3659" text-anchor="start" font-weight="600">How does the plant differ from what the seed packet says?</text>
+<rect x="20" y="48" width="314" height="288" rx="9" fill="#fff" stroke="#dbe1ea" stroke-width="1.2"/>
+<text x="36.0" y="74.0" font-size="15" fill="#1f2a3a" text-anchor="start" font-weight="600">It contradicts the packet</text>
+<text x="36.0" y="95.0" font-size="13.5" fill="#5d6679" text-anchor="start">What the packet says is false.</text>
+<rect x="31" y="108" width="140" height="96" rx="9" fill="#edf2fe" stroke="#edf2fe" stroke-width="0"/>
+<rect x="183" y="108" width="140" height="96" rx="9" fill="#e4f5f1" stroke="#e4f5f1" stroke-width="0"/>
+<g transform="translate(54 125) scale(0.45)" fill="#fff" stroke="#3a62d0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M-11 4 H11 L8 17 H-8Z"/><path d="M0 4 V-12" fill="none"/><path d="M0 -4 C-4 -14 -14 -14 -17 -12 C-15 -4 -8 -1 0 -4Z"/><path d="M0 -9 C3 -20 12 -22 17 -20 C16 -11 9 -6 0 -9Z"/></g>
+<text x="70.0" y="129.0" font-size="12.5" fill="#3a62d0" text-anchor="start" font-weight="600">packet says</text>
+<rect x="200" y="118" width="5.5" height="5.5" rx="1" fill="#0c8070" stroke="none" stroke-width="0"/>
+<rect x="200" y="125" width="5.5" height="5.5" rx="1" fill="#0c8070" stroke="none" stroke-width="0"/>
+<rect x="207" y="118" width="5.5" height="5.5" rx="1" fill="#0c8070" stroke="none" stroke-width="0"/>
+<rect x="207" y="125" width="5.5" height="5.5" rx="1" fill="#0c8070" stroke="none" stroke-width="0"/>
+<rect x="214" y="118" width="5.5" height="5.5" rx="1" fill="#0c8070" stroke="none" stroke-width="0"/>
+<rect x="214" y="125" width="5.5" height="5.5" rx="1" fill="#0c8070" stroke="none" stroke-width="0"/>
+<text x="228.0" y="129.0" font-size="12.5" fill="#0c8070" text-anchor="start" font-weight="600">really</text>
+<rect x="38" y="154" width="126" height="25" rx="6" fill="#fff" stroke="#dbe1ea" stroke-width="1.2"/>
+<text x="101.0" y="171.0" font-size="12.5" fill="#1b2333" text-anchor="middle">“blue flowers”</text>
+<rect x="190" y="154" width="126" height="25" rx="6" fill="#fff0f3" stroke="#d03a5c" stroke-width="1.5"/>
+<text x="253.0" y="171.0" font-size="12.5" fill="#d03a5c" text-anchor="middle" font-weight="600">red flowers</text>
+<circle cx="177" cy="166.5" r="8.5" fill="#d03a5c"/>
+<text x="177.0" y="171.1" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">≠</text>
+<path d="M30 224 L324 224" fill="none" stroke="#dbe1ea" stroke-width="1.2"/>
+<rect x="36" y="214" width="69.556640625" height="20" rx="10" fill="#e8ecf3" stroke="none" stroke-width="0"/>
+<text x="70.8" y="228.5" font-size="12.5" fill="#5d6679" text-anchor="middle" font-weight="600">Example</text>
+<text x="36.0" y="254.0" font-size="13" fill="#3a62d0" text-anchor="start">Packet says</text>
+<text x="36.0" y="273.0" font-size="14" fill="#1f2a3a" text-anchor="start" font-style="italic">“Flowers in June.”</text>
+<text x="36.0" y="300.0" font-size="13" fill="#0c8070" text-anchor="start">Really</text>
+<text x="36.0" y="319.0" font-size="14" fill="#0c8070" text-anchor="start" font-weight="600">it first flowered in September</text>
+<rect x="343" y="48" width="314" height="288" rx="9" fill="#fff" stroke="#dbe1ea" stroke-width="1.2"/>
+<text x="359.0" y="74.0" font-size="15" fill="#1f2a3a" text-anchor="start" font-weight="600">It does not support the packet</text>
+<text x="359.0" y="95.0" font-size="13.5" fill="#5d6679" text-anchor="start">It may be true, but nothing shows it.</text>
+<rect x="354" y="108" width="140" height="96" rx="9" fill="#edf2fe" stroke="#edf2fe" stroke-width="0"/>
+<rect x="506" y="108" width="140" height="96" rx="9" fill="#e4f5f1" stroke="#e4f5f1" stroke-width="0"/>
+<g transform="translate(377 125) scale(0.45)" fill="#fff" stroke="#3a62d0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M-11 4 H11 L8 17 H-8Z"/><path d="M0 4 V-12" fill="none"/><path d="M0 -4 C-4 -14 -14 -14 -17 -12 C-15 -4 -8 -1 0 -4Z"/><path d="M0 -9 C3 -20 12 -22 17 -20 C16 -11 9 -6 0 -9Z"/></g>
+<text x="393.0" y="129.0" font-size="12.5" fill="#3a62d0" text-anchor="start" font-weight="600">packet says</text>
+<rect x="523" y="118" width="5.5" height="5.5" rx="1" fill="#0c8070" stroke="none" stroke-width="0"/>
+<rect x="523" y="125" width="5.5" height="5.5" rx="1" fill="#0c8070" stroke="none" stroke-width="0"/>
+<rect x="530" y="118" width="5.5" height="5.5" rx="1" fill="#0c8070" stroke="none" stroke-width="0"/>
+<rect x="530" y="125" width="5.5" height="5.5" rx="1" fill="#0c8070" stroke="none" stroke-width="0"/>
+<rect x="537" y="118" width="5.5" height="5.5" rx="1" fill="#0c8070" stroke="none" stroke-width="0"/>
+<rect x="537" y="125" width="5.5" height="5.5" rx="1" fill="#0c8070" stroke="none" stroke-width="0"/>
+<text x="551.0" y="129.0" font-size="12.5" fill="#0c8070" text-anchor="start" font-weight="600">really</text>
+<rect x="361" y="154" width="126" height="25" rx="6" fill="#fff" stroke="#dbe1ea" stroke-width="1.2"/>
+<text x="424.0" y="171.0" font-size="12.5" fill="#1b2333" text-anchor="middle">“sweet fruit”</text>
+<rect x="513" y="154" width="126" height="25" rx="6" fill="#fff0f3" stroke="#d03a5c" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="576.0" y="171.0" font-size="12.5" fill="#d03a5c" text-anchor="middle" font-weight="600">no fruit yet</text>
+<circle cx="500" cy="166.5" r="8.5" fill="#d03a5c"/>
+<text x="500.0" y="171.1" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">?</text>
+<path d="M353 224 L647 224" fill="none" stroke="#dbe1ea" stroke-width="1.2"/>
+<rect x="359" y="214" width="69.556640625" height="20" rx="10" fill="#e8ecf3" stroke="none" stroke-width="0"/>
+<text x="393.8" y="228.5" font-size="12.5" fill="#5d6679" text-anchor="middle" font-weight="600">Example</text>
+<text x="359.0" y="254.0" font-size="13" fill="#3a62d0" text-anchor="start">Packet says</text>
+<text x="359.0" y="273.0" font-size="14" fill="#1f2a3a" text-anchor="start" font-style="italic">“Survives the winter.”</text>
+<text x="359.0" y="300.0" font-size="13" fill="#0c8070" text-anchor="start">Really</text>
+<text x="359.0" y="319.0" font-size="14" fill="#0c8070" text-anchor="start" font-weight="600">it has only been grown in summer</text>
+<rect x="666" y="48" width="314" height="288" rx="9" fill="#fff" stroke="#dbe1ea" stroke-width="1.2"/>
+<text x="682.0" y="74.0" font-size="15" fill="#1f2a3a" text-anchor="start" font-weight="600">It shows something the packet left out</text>
+<text x="682.0" y="95.0" font-size="13.5" fill="#5d6679" text-anchor="start">It is true, but not the whole story.</text>
+<rect x="677" y="108" width="140" height="96" rx="9" fill="#edf2fe" stroke="#edf2fe" stroke-width="0"/>
+<rect x="829" y="108" width="140" height="96" rx="9" fill="#e4f5f1" stroke="#e4f5f1" stroke-width="0"/>
+<g transform="translate(700 125) scale(0.45)" fill="#fff" stroke="#3a62d0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M-11 4 H11 L8 17 H-8Z"/><path d="M0 4 V-12" fill="none"/><path d="M0 -4 C-4 -14 -14 -14 -17 -12 C-15 -4 -8 -1 0 -4Z"/><path d="M0 -9 C3 -20 12 -22 17 -20 C16 -11 9 -6 0 -9Z"/></g>
+<text x="716.0" y="129.0" font-size="12.5" fill="#3a62d0" text-anchor="start" font-weight="600">packet says</text>
+<rect x="846" y="118" width="5.5" height="5.5" rx="1" fill="#0c8070" stroke="none" stroke-width="0"/>
+<rect x="846" y="125" width="5.5" height="5.5" rx="1" fill="#0c8070" stroke="none" stroke-width="0"/>
+<rect x="853" y="118" width="5.5" height="5.5" rx="1" fill="#0c8070" stroke="none" stroke-width="0"/>
+<rect x="853" y="125" width="5.5" height="5.5" rx="1" fill="#0c8070" stroke="none" stroke-width="0"/>
+<rect x="860" y="118" width="5.5" height="5.5" rx="1" fill="#0c8070" stroke="none" stroke-width="0"/>
+<rect x="860" y="125" width="5.5" height="5.5" rx="1" fill="#0c8070" stroke="none" stroke-width="0"/>
+<text x="874.0" y="129.0" font-size="12.5" fill="#0c8070" text-anchor="start" font-weight="600">really</text>
+<rect x="684" y="142" width="126" height="25" rx="6" fill="#fff" stroke="#dbe1ea" stroke-width="1.2"/>
+<text x="747.0" y="159.0" font-size="12.5" fill="#1b2333" text-anchor="middle">“grows tall”</text>
+<rect x="836" y="142" width="126" height="25" rx="6" fill="#fff" stroke="#dbe1ea" stroke-width="1.2"/>
+<text x="899.0" y="159.0" font-size="12.5" fill="#1b2333" text-anchor="middle">it is tall</text>
+<rect x="684" y="172" width="126" height="25" rx="6" fill="#fff0f3" stroke="#d03a5c" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="747.0" y="189.0" font-size="12.5" fill="#d03a5c" text-anchor="middle" font-weight="600">not mentioned</text>
+<rect x="836" y="172" width="126" height="25" rx="6" fill="#fff" stroke="#dbe1ea" stroke-width="1.2"/>
+<text x="899.0" y="189.0" font-size="12.5" fill="#1b2333" text-anchor="middle">it has thorns</text>
+<circle cx="823" cy="154.5" r="8.5" fill="#98a2b3"/>
+<text x="823.0" y="159.1" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">=</text>
+<circle cx="823" cy="184.5" r="8.5" fill="#d03a5c"/>
+<text x="823.0" y="189.1" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">≠</text>
+<path d="M676 224 L970 224" fill="none" stroke="#dbe1ea" stroke-width="1.2"/>
+<rect x="682" y="214" width="69.556640625" height="20" rx="10" fill="#e8ecf3" stroke="none" stroke-width="0"/>
+<text x="716.8" y="228.5" font-size="12.5" fill="#5d6679" text-anchor="middle" font-weight="600">Example</text>
+<text x="682.0" y="254.0" font-size="13" fill="#3a62d0" text-anchor="start">Packet says</text>
+<text x="682.0" y="273.0" font-size="14" fill="#1f2a3a" text-anchor="start" font-style="italic">“Easy to grow.”</text>
+<text x="682.0" y="300.0" font-size="13" fill="#0c8070" text-anchor="start">Really</text>
+<text x="682.0" y="319.0" font-size="14" fill="#0c8070" text-anchor="start" font-weight="600">it also takes over the garden</text></svg>

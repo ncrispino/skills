@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 452" width="1000" height="452" font-family="Inter, Arial, Helvetica, sans-serif"><rect width="1000" height="452" fill="#fff"/><rect x="8" y="8" width="984" height="62" rx="14" fill="#edf2fe" stroke="#edf2fe" stroke-width="0"/>
+<g transform="translate(42 42) scale(1)" fill="#fff" stroke="#3a62d0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M-11 4 H11 L8 17 H-8Z"/><path d="M0 4 V-12" fill="none"/><path d="M0 -4 C-4 -14 -14 -14 -17 -12 C-15 -4 -8 -1 0 -4Z"/><path d="M0 -9 C3 -20 12 -22 17 -20 C16 -11 9 -6 0 -9Z"/></g>
+<text x="78.0" y="34.0" font-size="13.5" fill="#3a62d0" text-anchor="start" font-weight="600">The question</text>
+<text x="78.0" y="55.0" font-size="14.5" fill="#1f2a3a" text-anchor="start" font-style="italic">“Does the new plant food make tomatoes grow faster?”</text>
+<text x="690.0" y="34.0" font-size="13.5" fill="#3a62d0" text-anchor="start" font-weight="600">What the gardener reports</text>
+<text x="690.0" y="55.0" font-size="14.5" fill="#1f2a3a" text-anchor="start" font-style="italic">“They grew 30% faster.”</text>
+<circle cx="21" cy="97" r="11" fill="#1b2333"/>
+<text x="21.0" y="102.0" font-size="13.5" fill="#fff" text-anchor="middle" font-weight="600">1</text>
+<text x="40.0" y="102.0" font-size="15" fill="#1f2a3a" text-anchor="start" font-weight="600">What else could explain it?</text>
+<circle cx="359" cy="97" r="11" fill="#1b2333"/>
+<text x="359.0" y="102.0" font-size="13.5" fill="#fff" text-anchor="middle" font-weight="600">2</text>
+<text x="378.0" y="102.0" font-size="15" fill="#1f2a3a" text-anchor="start" font-weight="600">What do we measure?</text>
+<circle cx="697" cy="97" r="11" fill="#1b2333"/>
+<text x="697.0" y="102.0" font-size="13.5" fill="#fff" text-anchor="middle" font-weight="600">3</text>
+<text x="716.0" y="102.0" font-size="15" fill="#1f2a3a" text-anchor="start" font-weight="600">What did it show?</text>
+<rect x="8" y="116" width="316" height="62" rx="9" fill="#fff" stroke="#cf3659" stroke-width="1.6"/>
+<text x="22.0" y="142.0" font-size="14.5" fill="#cf3659" text-anchor="start" font-weight="600">Those plants got more sun</text>
+<text x="22.0" y="162.0" font-size="13.5" fill="#5d6679" text-anchor="start">one bed is next to a wall</text>
+<rect x="346" y="116" width="316" height="62" rx="9" fill="#fff" stroke="#0c8070" stroke-width="1.4"/>
+<text x="360.0" y="142.0" font-size="14.5" fill="#0c8070" text-anchor="start" font-weight="600">Hours of sun on each bed</text>
+
+<text x="360.0" y="162.0" font-size="13.5" fill="#5d6679" text-anchor="start">every day of the test</text>
+<rect x="684" y="116" width="308" height="62" rx="9" fill="#fff0f3" stroke="none" stroke-width="0"/>
+<path d="M700 141 L712 153" fill="none" stroke="#d03a5c" stroke-width="3"/>
+<path d="M712 141 L700 153" fill="none" stroke="#d03a5c" stroke-width="3"/>
+<text x="728.0" y="142.0" font-size="14.5" fill="#d03a5c" text-anchor="start" font-weight="600">The fed bed got more sun</text>
+<text x="728.0" y="162.0" font-size="13.5" fill="#5d6679" text-anchor="start">so the test is not fair</text>
+<path d="M327 147 L343 147" fill="none" stroke="#5d6679" stroke-width="1.8"/>
+<path d="M343 147 L334.8 143.3 L334.8 150.7Z" fill="#5d6679"/>
+<path d="M665 147 L681 147" fill="none" stroke="#5d6679" stroke-width="1.8"/>
+<path d="M681 147 L672.8 143.3 L672.8 150.7Z" fill="#5d6679"/>
+<rect x="8" y="188" width="316" height="62" rx="9" fill="#fff" stroke="#cf3659" stroke-width="1.6"/>
+<text x="22.0" y="214.0" font-size="14.5" fill="#cf3659" text-anchor="start" font-weight="600">They were a different kind</text>
+<text x="22.0" y="234.0" font-size="13.5" fill="#5d6679" text-anchor="start">seeds are easy to mix up</text>
+<rect x="346" y="188" width="316" height="62" rx="9" fill="#fff" stroke="#0c8070" stroke-width="1.4"/>
+<text x="360.0" y="214.0" font-size="14.5" fill="#0c8070" text-anchor="start" font-weight="600">The seed label in each pot</text>
+
+
+<text x="360.0" y="234.0" font-size="13.5" fill="#5d6679" text-anchor="start">and the day it was planted</text>
+<rect x="684" y="188" width="308" height="62" rx="9" fill="#e4f5f1" stroke="none" stroke-width="0"/>
+<g transform="translate(706 219) scale(1.2)" fill="none" stroke="#0c8070" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M-6 0 L-1.5 5 L7 -6"/></g>
+<text x="728.0" y="214.0" font-size="14.5" fill="#0c8070" text-anchor="start" font-weight="600">All were the same kind</text>
+<text x="728.0" y="234.0" font-size="13.5" fill="#5d6679" text-anchor="start">planted on the same day</text>
+<path d="M327 219 L343 219" fill="none" stroke="#5d6679" stroke-width="1.8"/>
+<path d="M343 219 L334.8 215.3 L334.8 222.7Z" fill="#5d6679"/>
+<path d="M665 219 L681 219" fill="none" stroke="#5d6679" stroke-width="1.8"/>
+<path d="M681 219 L672.8 215.3 L672.8 222.7Z" fill="#5d6679"/>
+<rect x="8" y="260" width="316" height="62" rx="9" fill="#fff" stroke="#b06600" stroke-width="1.6"/>
+<text x="22.0" y="286.0" font-size="14.5" fill="#b06600" text-anchor="start" font-weight="600">Snails ate the other plants</text>
+<text x="22.0" y="306.0" font-size="13.5" fill="#5d6679" text-anchor="start">the garden is open</text>
+<rect x="346" y="260" width="316" height="62" rx="9" fill="#fff" stroke="#0c8070" stroke-width="1.4"/>
+<text x="360.0" y="286.0" font-size="14.5" fill="#0c8070" text-anchor="start" font-weight="600">A photo of every plant</text>
+
+
+<text x="360.0" y="306.0" font-size="13.5" fill="#5d6679" text-anchor="start">taken each morning</text>
+<rect x="684" y="260" width="308" height="62" rx="9" fill="#e4f5f1" stroke="none" stroke-width="0"/>
+<g transform="translate(706 291) scale(1.2)" fill="none" stroke="#0c8070" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M-6 0 L-1.5 5 L7 -6"/></g>
+<text x="728.0" y="286.0" font-size="14.5" fill="#0c8070" text-anchor="start" font-weight="600">No plant was eaten</text>
+<text x="728.0" y="306.0" font-size="13.5" fill="#5d6679" text-anchor="start">every leaf was whole</text>
+<path d="M327 291 L343 291" fill="none" stroke="#5d6679" stroke-width="1.8"/>
+<path d="M343 291 L334.8 287.3 L334.8 294.7Z" fill="#5d6679"/>
+<path d="M665 291 L681 291" fill="none" stroke="#5d6679" stroke-width="1.8"/>
+<path d="M681 291 L672.8 287.3 L672.8 294.7Z" fill="#5d6679"/>
+<rect x="346" y="332" width="316" height="34" rx="9" fill="#f1f3f7" stroke="#c3cbd6" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="504.0" y="354.0" font-size="13.5" fill="#5d6679" text-anchor="middle">Not measured: everything else</text>
+<rect x="8" y="382" width="984" height="58" rx="14" fill="#0c8070" stroke="#0c8070" stroke-width="0"/>
+<circle cx="34" cy="411" r="11" fill="#fff"/>
+<text x="34.0" y="416.0" font-size="13.5" fill="#0c8070" text-anchor="middle" font-weight="600">4</text>
+<text x="56.0" y="416.0" font-size="15" fill="#fff" text-anchor="start" font-weight="600">What do we do?</text>
+<text x="200.0" y="407.0" font-size="14.5" fill="#fff" text-anchor="start" font-weight="600">Do not trust the 30%.</text>
+<text x="200.0" y="427.0" font-size="13.5" fill="#fff" text-anchor="start">This season: move the pots so that all get the same sun. Next season: run the test again.</text></svg>

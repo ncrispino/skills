@@ -1,0 +1,23 @@
+% Clean tables and placeholders for a paper. Preamble:
+\usepackage{booktabs,tabularx,array,colortbl,xcolor}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+% Thin gray rule between rows. Use it when cells wrap onto several lines.
+\newcommand{\lightrule}{\arrayrulecolor{black!20}\midrule[0.3pt]\arrayrulecolor{black}}
+% Mark anything that still needs data, in one color, so none is missed.
+\definecolor{tbdc}{HTML}{8A6D1A}
+\newcommand{\tbd}{\textcolor{tbdc}{--}}
+\newcommand{\tbdnote}{\textcolor{tbdc}{[Placeholder]}}
+
+% No vertical rules. Top, header and bottom rules, plus \lightrule if needed.
+\begin{table}[t]\centering\small\renewcommand{\arraystretch}{1.15}
+\caption{One sentence on what to take from the table.}
+\begin{tabularx}{\linewidth}{@{}lLL@{}}
+\toprule
+Method & Question it can answer & Cannot show \\
+\midrule
+First & A direct question, worded like the others & A short phrase \\
+\lightrule
+Second & Another direct question & A short phrase \\
+\bottomrule
+\end{tabularx}
+\end{table}

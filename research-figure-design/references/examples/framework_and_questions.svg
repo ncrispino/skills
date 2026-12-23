@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Inter, Arial, Helvetica, sans-serif"><rect width="1000" height="400" fill="#fff"/><rect x="8" y="8" width="984" height="196" rx="16" fill="#f4f6fa" stroke="#c9d1de" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="26.0" y="34.0" font-size="16" fill="#1f2a3a" text-anchor="start" font-weight="600">Garden plan</text>
+<text x="129.6" y="34.0" font-size="13.5" fill="#5d6679" text-anchor="start">the parts every garden has</text>
+<rect x="24" y="50" width="258" height="136" rx="12" fill="#dfe8fd" stroke="#dfe8fd" stroke-width="0"/>
+<text x="40.0" y="76.0" font-size="15" fill="#3a62d0" text-anchor="start" font-weight="600">Gardener</text>
+<text x="40.0" y="96.0" font-size="13.5" fill="#5d6679" text-anchor="start">chooses what to plant</text>
+<g transform="translate(60 142) scale(1)" fill="#fff" stroke="#3a62d0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M-11 4 H11 L8 17 H-8Z"/><path d="M0 4 V-12" fill="none"/><path d="M0 -4 C-4 -14 -14 -14 -17 -12 C-15 -4 -8 -1 0 -4Z"/><path d="M0 -9 C3 -20 12 -22 17 -20 C16 -11 9 -6 0 -9Z"/></g>
+<text x="98.0" y="138.0" font-size="13.5" fill="#1f2a3a" text-anchor="start">seeds, bulbs,</text>
+<text x="98.0" y="156.0" font-size="13.5" fill="#1f2a3a" text-anchor="start">and cuttings</text>
+<rect x="352" y="50" width="286" height="136" rx="12" fill="#d3eee8" stroke="#d3eee8" stroke-width="0"/>
+<text x="368.0" y="76.0" font-size="15" fill="#0c8070" text-anchor="start" font-weight="600">Garden bed</text>
+<text x="368.0" y="96.0" font-size="13.5" fill="#5d6679" text-anchor="start">gives the plant what it needs</text>
+<g transform="translate(380 142)" fill="#fff" stroke="#23794b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M0 -11 C5 -4 8 0 8 4 A8 8 0 0 1 -8 4 C-8 0 -5 -4 0 -11Z"/></g>
+<g transform="translate(422 142)" fill="#fff" stroke="#23794b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M0 -11 V11 M0 -5 C-4 -4 -8 0 -9 6 M0 -5 C4 -4 8 0 9 6 M0 2 C-2 4 -4 7 -4 10 M0 2 C2 4 4 7 4 10" fill="none"/></g>
+<g transform="translate(464 142)" fill="#fff" stroke="#23794b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><ellipse rx="6" ry="8"/><path d="M0 -8 V8 M-6 -3 L-11 -6 M-6 1 H-11 M-6 4 L-10 8 M6 -3 L11 -6 M6 1 H11 M6 4 L10 8 M-2 -8 L-4 -12 M2 -8 L4 -12" fill="none"/></g>
+<g transform="translate(508 142)" fill="#fff" stroke="#23794b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M-10 -6 L0 -11 L10 -6 V6 L0 11 L-10 6Z M-10 -6 L0 -1 L10 -6 M0 -1 V11"/></g>
+<text x="532.0" y="138.0" font-size="13.5" fill="#1f2a3a" text-anchor="start">safe from</text>
+<text x="532.0" y="156.0" font-size="13.5" fill="#1f2a3a" text-anchor="start">the frost</text>
+<rect x="708" y="50" width="268" height="136" rx="12" fill="#0c8070" stroke="#0c8070" stroke-width="0"/>
+<text x="724.0" y="76.0" font-size="15" fill="#fff" text-anchor="start" font-weight="600">Garden diary</text>
+<text x="724.0" y="96.0" font-size="13.5" fill="#fff" text-anchor="start">what happened, day by day</text>
+<rect x="720" y="106" width="244" height="21" rx="4" fill="#fff" stroke="#fff" stroke-width="0"/>
+<text x="728.0" y="121.0" font-size="13" fill="#1f2a3a" text-anchor="start">bed 7 · day 12 · first leaf</text>
+<rect x="720" y="131" width="244" height="21" rx="4" fill="#fff" stroke="#fff" stroke-width="0"/>
+<text x="728.0" y="146.0" font-size="13" fill="#1f2a3a" text-anchor="start">bed 7 · day 40 · first flower</text>
+<rect x="720" y="156" width="244" height="21" rx="4" fill="#fff" stroke="#fff" stroke-width="0"/>
+<text x="728.0" y="171.0" font-size="13" fill="#1f2a3a" text-anchor="start">bed 7 · day 75 · ripe fruit</text>
+<path d="M286 118 L348 118" fill="none" stroke="#1b2333" stroke-width="2.4"/>
+<path d="M348 118 L339.8 114.3 L339.8 121.7Z" fill="#1b2333"/>
+<path d="M642 118 L704 118" fill="none" stroke="#1b2333" stroke-width="2.4"/>
+<path d="M704 118 L695.8 114.3 L695.8 121.7Z" fill="#1b2333"/>
+<text x="26.0" y="238.0" font-size="16" fill="#1f2a3a" text-anchor="start" font-weight="600">What each gardener still has to decide</text>
+<rect x="8" y="252" width="318" height="138" rx="14" fill="#f4f6fa" stroke="#f4f6fa" stroke-width="0"/>
+<text x="24.0" y="278.0" font-size="15" fill="#1f2a3a" text-anchor="start" font-weight="600">Which seeds to keep</text>
+<text x="24.0" y="376.0" font-size="13.5" fill="#5d6679" text-anchor="start">keep the few that grew best</text>
+<rect x="341" y="252" width="318" height="138" rx="14" fill="#f4f6fa" stroke="#f4f6fa" stroke-width="0"/>
+<text x="357.0" y="278.0" font-size="15" fill="#1f2a3a" text-anchor="start" font-weight="600">Whether a plant is healthy</text>
+<text x="357.0" y="376.0" font-size="13.5" fill="#5d6679" text-anchor="start">quick checks first, then a closer look</text>
+<rect x="674" y="252" width="318" height="138" rx="14" fill="#f4f6fa" stroke="#f4f6fa" stroke-width="0"/>
+<text x="690.0" y="278.0" font-size="15" fill="#1f2a3a" text-anchor="start" font-weight="600">When to step in</text>
+
+<circle cx="30" cy="300" r="3.4" fill="#c3cbd6"/>
+<circle cx="30" cy="315" r="3.4" fill="#c3cbd6"/>
+<circle cx="30" cy="330" r="3.4" fill="#c3cbd6"/>
+<circle cx="30" cy="345" r="3.4" fill="#c3cbd6"/>
+<circle cx="45" cy="300" r="3.4" fill="#c3cbd6"/>
+<circle cx="45" cy="315" r="5" fill="#0c8070"/>
+<circle cx="45" cy="330" r="3.4" fill="#c3cbd6"/>
+<circle cx="45" cy="345" r="3.4" fill="#c3cbd6"/>
+<circle cx="60" cy="300" r="3.4" fill="#c3cbd6"/>
+<circle cx="60" cy="315" r="3.4" fill="#c3cbd6"/>
+<circle cx="60" cy="330" r="3.4" fill="#c3cbd6"/>
+<circle cx="60" cy="345" r="3.4" fill="#c3cbd6"/>
+<circle cx="75" cy="300" r="3.4" fill="#c3cbd6"/>
+<circle cx="75" cy="315" r="3.4" fill="#c3cbd6"/>
+<circle cx="75" cy="330" r="3.4" fill="#c3cbd6"/>
+<circle cx="75" cy="345" r="3.4" fill="#c3cbd6"/>
+<circle cx="90" cy="300" r="3.4" fill="#c3cbd6"/>
+<circle cx="90" cy="315" r="5" fill="#0c8070"/>
+<circle cx="90" cy="330" r="3.4" fill="#c3cbd6"/>
+<circle cx="90" cy="345" r="3.4" fill="#c3cbd6"/>
+<circle cx="105" cy="300" r="3.4" fill="#c3cbd6"/>
+<circle cx="105" cy="315" r="3.4" fill="#c3cbd6"/>
+<circle cx="105" cy="330" r="3.4" fill="#c3cbd6"/>
+<circle cx="105" cy="345" r="3.4" fill="#c3cbd6"/>
+<circle cx="120" cy="300" r="3.4" fill="#c3cbd6"/>
+<circle cx="120" cy="315" r="3.4" fill="#c3cbd6"/>
+<circle cx="120" cy="330" r="3.4" fill="#c3cbd6"/>
+<circle cx="120" cy="345" r="3.4" fill="#c3cbd6"/>
+<circle cx="135" cy="300" r="5" fill="#0c8070"/>
+<circle cx="135" cy="315" r="3.4" fill="#c3cbd6"/>
+<circle cx="135" cy="330" r="3.4" fill="#c3cbd6"/>
+<circle cx="135" cy="345" r="3.4" fill="#c3cbd6"/>
+<circle cx="150" cy="300" r="3.4" fill="#c3cbd6"/>
+<circle cx="150" cy="315" r="3.4" fill="#c3cbd6"/>
+<circle cx="150" cy="330" r="3.4" fill="#c3cbd6"/>
+<circle cx="150" cy="345" r="3.4" fill="#c3cbd6"/>
+<path d="M166 322 L206 322" fill="none" stroke="#1b2333" stroke-width="2.2"/>
+<path d="M206 322 L197.8 318.3 L197.8 325.7Z" fill="#1b2333"/>
+<rect x="214" y="297" width="96" height="50" rx="8" fill="#0c8070" stroke="#0c8070" stroke-width="0"/>
+<circle cx="238" cy="322" r="6" fill="#fff"/>
+<circle cx="262" cy="322" r="6" fill="#fff"/>
+<circle cx="286" cy="322" r="6" fill="#fff"/>
+<rect x="357" y="297" width="84" height="50" rx="8" fill="#0c8070" stroke="#0c8070" stroke-width="0"/>
+<circle cx="377" cy="322" r="6" fill="#fff"/>
+<circle cx="399" cy="322" r="6" fill="#fff"/>
+<circle cx="421" cy="322" r="6" fill="#fff"/>
+<path d="M445 322 L466 322" fill="none" stroke="#1b2333" stroke-width="2.2"/>
+<path d="M466 322 L457.8 318.3 L457.8 325.7Z" fill="#1b2333"/>
+<rect x="470" y="300" width="58" height="44" rx="9" fill="#fff" stroke="#1b2333" stroke-width="1.5"/>
+<g transform="translate(484 322) scale(0.9)" fill="none" stroke="#0c8070" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M-6 0 L-1.5 5 L7 -6"/></g>
+<path d="M505.5 316.5 L516.5 327.5" fill="none" stroke="#d03a5c" stroke-width="2.6"/>
+<path d="M516.5 316.5 L505.5 327.5" fill="none" stroke="#d03a5c" stroke-width="2.6"/>
+<path d="M532 322 L553 322" fill="none" stroke="#1b2333" stroke-width="2.2"/>
+<path d="M553 322 L544.8 318.3 L544.8 325.7Z" fill="#1b2333"/>
+<g transform="translate(578 326) scale(0.85)" fill="#fff" stroke="#0c8070" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M-11 4 H11 L8 17 H-8Z"/><path d="M0 4 V-12" fill="none"/><path d="M0 -4 C-4 -14 -14 -14 -17 -12 C-15 -4 -8 -1 0 -4Z"/><path d="M0 -9 C3 -20 12 -22 17 -20 C16 -11 9 -6 0 -9Z"/></g>
+<path d="M602 322 L620 322" fill="none" stroke="#1b2333" stroke-width="2.2"/>
+<path d="M620 322 L611.8 318.3 L611.8 325.7Z" fill="#1b2333"/>
+<text x="636.0" y="329.0" font-size="20" fill="#1f2a3a" text-anchor="middle" font-weight="600">?</text>
+<path d="M712 304 L732 340 H692Z" fill="#ffd45c" stroke="#b06600" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="712.0" y="335.0" font-size="18" fill="#1b2333" text-anchor="middle" font-weight="600">!</text>
+<path d="M742 325 L766 325 L766 299 L788 299" fill="none" stroke="#1b2333" stroke-width="1.8"/>
+<path d="M788 299 L779.8 295.3 L779.8 302.7Z" fill="#1b2333"/>
+<path d="M796 290 H820 V305 H808 L802 311 V305 H796Z" fill="#0c8070"/>
+<text x="830.0" y="304.0" font-size="14" fill="#1f2a3a" text-anchor="start" font-weight="600">Ask a neighbor</text>
+<path d="M742 325 L788 325" fill="none" stroke="#1b2333" stroke-width="1.8"/>
+<path d="M788 325 L779.8 321.3 L779.8 328.7Z" fill="#1b2333"/>
+<circle cx="808" cy="325" r="11" fill="#d03a5c"/>
+<path d="M804.5 320 L804.5 330" fill="none" stroke="#fff" stroke-width="2.8"/>
+<path d="M811.5 320 L811.5 330" fill="none" stroke="#fff" stroke-width="2.8"/>
+<text x="830.0" y="330.0" font-size="14" fill="#1f2a3a" text-anchor="start" font-weight="600">Stop watering</text>
+<path d="M742 325 L766 325 L766 351 L788 351" fill="none" stroke="#1b2333" stroke-width="1.8"/>
+<path d="M788 351 L779.8 347.3 L779.8 354.7Z" fill="#1b2333"/>
+<g transform="translate(808 351) scale(0.75)" fill="#fff" stroke="#3a62d0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M-15 0 Q0 -16 15 0 Q0 16 -15 0Z"/><circle r="4.6" fill="#3a62d0"/></g>
+<text x="830.0" y="356.0" font-size="14" fill="#1f2a3a" text-anchor="start" font-weight="600">Wait and watch</text>
+<text x="690.0" y="376.0" font-size="13.5" fill="#5d6679" text-anchor="start">act now, or next season</text></svg>

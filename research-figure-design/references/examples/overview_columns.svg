@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 545" width="1000" height="545" font-family="Inter, Arial, Helvetica, sans-serif"><rect width="1000" height="545" fill="#fff"/><rect x="8" y="8" width="210" height="217" rx="14" fill="#edf2fe" stroke="#edf2fe" stroke-width="0"/>
+<g transform="translate(38 38) scale(1.05)" fill="#fff" stroke="#3a62d0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M-15 0 Q0 -16 15 0 Q0 16 -15 0Z"/><circle r="4.6" fill="#3a62d0"/></g>
+<text x="64.0" y="34.0" font-size="15" fill="#3a62d0" text-anchor="start" font-weight="600">A quick look</text>
+<text x="64.0" y="53.0" font-size="13.5" fill="#5d6679" text-anchor="start">color, shine, droop</text>
+<text x="64.0" y="70.0" font-size="13.5" fill="#5d6679" text-anchor="start">shows only this side</text>
+<rect x="17" y="90" width="192" height="126" rx="9" fill="#fff" stroke="#dbe1ea" stroke-width="1.2"/>
+<g transform="translate(113.0 132) scale(1.15)" fill="#fff" stroke="#3a62d0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M-11 4 H11 L8 17 H-8Z"/><path d="M0 4 V-12" fill="none"/><path d="M0 -4 C-4 -14 -14 -14 -17 -12 C-15 -4 -8 -1 0 -4Z"/><path d="M0 -9 C3 -20 12 -22 17 -20 C16 -11 9 -6 0 -9Z"/></g>
+<text x="113.0" y="172.0" font-size="15" fill="#1b2333" text-anchor="middle" font-weight="600">Leaves</text>
+<path d="M17 187 H209 V207 Q209 216 200 216 H26 Q17 216 17 207Z" fill="#dbe5fd"/>
+<text x="113.0" y="206.5" font-size="13.5" fill="#3a62d0" text-anchor="middle" font-weight="600">Easy to see</text>
+<rect x="8" y="253" width="210" height="284" rx="14" fill="#e4f5f1" stroke="#e4f5f1" stroke-width="0"/>
+<rect x="17" y="262" width="192" height="126" rx="9" fill="#fff" stroke="#dbe1ea" stroke-width="1.2"/>
+<g transform="translate(47 296)" fill="#fff" stroke="#0c8070" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M0 -11 C5 -4 8 0 8 4 A8 8 0 0 1 -8 4 C-8 0 -5 -4 0 -11Z"/></g>
+<g transform="translate(91 296)" fill="#fff" stroke="#0c8070" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M0 -11 V11 M0 -5 C-4 -4 -8 0 -9 6 M0 -5 C4 -4 8 0 9 6 M0 2 C-2 4 -4 7 -4 10 M0 2 C2 4 4 7 4 10" fill="none"/></g>
+<g transform="translate(135 296)" fill="#fff" stroke="#0c8070" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><ellipse rx="6" ry="8"/><path d="M0 -8 V8 M-6 -3 L-11 -6 M-6 1 H-11 M-6 4 L-10 8 M6 -3 L11 -6 M6 1 H11 M6 4 L10 8 M-2 -8 L-4 -12 M2 -8 L4 -12" fill="none"/></g>
+<g transform="translate(179 296)" fill="#fff" stroke="#0c8070" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M-10 -6 L0 -11 L10 -6 V6 L0 11 L-10 6Z M-10 -6 L0 -1 L10 -6 M0 -1 V11"/></g>
+<text x="113.0" y="342.0" font-size="15" fill="#1b2333" text-anchor="middle" font-weight="600">Soil</text>
+<path d="M17 359 H209 V379 Q209 388 200 388 H26 Q17 388 17 379Z" fill="#0c8070"/>
+<text x="113.0" y="378.5" font-size="13.5" fill="#fff" text-anchor="middle" font-weight="600">Hidden from view</text>
+<g transform="translate(38 434) scale(1.05)" fill="#fff" stroke="#0c8070" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M-15 0 Q0 -16 15 0 Q0 16 -15 0Z"/><circle r="4.6" fill="#0c8070"/></g>
+<text x="64.0" y="430.0" font-size="15" fill="#0c8070" text-anchor="start" font-weight="600">A soil</text>
+<text x="64.0" y="449.0" font-size="15" fill="#0c8070" text-anchor="start" font-weight="600">check</text>
+<text x="22.0" y="480.0" font-size="13.5" fill="#5d6679" text-anchor="start">shows how the roots are,</text>
+<text x="22.0" y="498.0" font-size="13.5" fill="#5d6679" text-anchor="start">so you can help before</text>
+<text x="22.0" y="516.0" font-size="13.5" fill="#5d6679" text-anchor="start">the leaves suffer</text>
+<path d="M51.0 229 L51.0 249" fill="none" stroke="#5d6679" stroke-width="1.8"/>
+<path d="M51.0 249 L54.7 240.8 L47.3 240.8Z" fill="#5d6679"/>
+<text x="59.0" y="244.0" font-size="13.5" fill="#5d6679" text-anchor="start">sugar</text>
+<path d="M175.0 249 L175.0 229" fill="none" stroke="#5d6679" stroke-width="1.8"/>
+<path d="M175.0 229 L171.3 237.2 L178.7 237.2Z" fill="#5d6679"/>
+<text x="167.0" y="244.0" font-size="13.5" fill="#5d6679" text-anchor="end">water</text>
+<rect x="228" y="8" width="250" height="529" rx="14" fill="#fff7e8" stroke="#fff7e8" stroke-width="0"/>
+<rect x="239" y="21" width="34" height="22" rx="11" fill="#b06600" stroke="#b06600" stroke-width="0"/>
+<text x="256.0" y="37.0" font-size="13.5" fill="#fff" text-anchor="middle" font-weight="600">P1</text>
+<text x="282.0" y="30.0" font-size="14.5" fill="#b06600" text-anchor="start" font-weight="600">The plant gets</text>
+<text x="282.0" y="49.0" font-size="14.5" fill="#b06600" text-anchor="start" font-weight="600">too much water</text>
+<text x="241.0" y="77.0" font-size="13.5" fill="#1f2a3a" text-anchor="start" font-weight="600">Plant:</text>
+<text x="283.3" y="77.0" font-size="13.5" fill="#1f2a3a" text-anchor="start">Peace lily by the window</text>
+<rect x="237" y="90" width="232" height="126" rx="9" fill="#fff" stroke="#dbe1ea" stroke-width="1.2"/>
+<path d="M237 187 H469 V207 Q469 216 460 216 H246 Q237 216 237 207Z" fill="#dbe5fd"/>
+<text x="248.0" y="206.5" font-size="13.5" fill="#3a62d0" text-anchor="start">Looks like:</text>
+<text x="321.4" y="206.5" font-size="13.5" fill="#3a62d0" text-anchor="start" font-weight="600">the plant is thirsty</text>
+<text x="248.0" y="111.0" font-size="13.5" fill="#5d6679" text-anchor="start">did</text>
+<text x="286" y="111.0" font-size="13" fill="#1b2333">watered on Monday</text>
+<text x="286" y="132.5" font-size="13" fill="#1b2333">watered on Friday</text>
+<text x="248.0" y="154.0" font-size="13.5" fill="#5d6679" text-anchor="start">sees</text>
+<text x="286" y="154.0" font-size="13" fill="#3a62d0">drooping leaves</text>
+<text x="248.0" y="175.5" font-size="13.5" fill="#5d6679" text-anchor="start">says</text>
+<text x="286.0" y="175.5" font-size="13.5" fill="#1f2a3a" text-anchor="start" font-style="italic">“It needs more water.”</text>
+<circle cx="254" cy="239" r="9" fill="#b06600"/>
+<text x="254.0" y="244.0" font-size="13.5" fill="#fff" text-anchor="middle" font-weight="600">?</text>
+<text x="271.0" y="244.0" font-size="14" fill="#b06600" text-anchor="start" font-weight="600">Is the soil dry?</text>
+<rect x="237" y="262" width="232" height="126" rx="9" fill="#fff" stroke="#dbe1ea" stroke-width="1.2"/>
+<path d="M237 359 H469 V379 Q469 388 460 388 H246 Q237 388 237 379Z" fill="#0c8070"/>
+<text x="248.0" y="378.5" font-size="13.5" fill="#fff" text-anchor="start">Really:</text>
+<text x="296.0" y="378.5" font-size="13.5" fill="#fff" text-anchor="start" font-weight="600">the roots are drowning</text>
+<rect x="237" y="404" width="232" height="124" rx="9" fill="#fff" stroke="#0c8070" stroke-width="1.8"/>
+<text x="248.0" y="425.0" font-size="13.5" fill="#0c8070" text-anchor="start">This week:</text>
+<text x="321.7" y="425.0" font-size="13.5" fill="#0c8070" text-anchor="start" font-weight="600">stop watering</text>
+<rect x="486" y="8" width="250" height="529" rx="14" fill="#f5f1fe" stroke="#f5f1fe" stroke-width="0"/>
+<rect x="497" y="21" width="34" height="22" rx="11" fill="#7049d0" stroke="#7049d0" stroke-width="0"/>
+<text x="514.0" y="37.0" font-size="13.5" fill="#fff" text-anchor="middle" font-weight="600">P2</text>
+<text x="540.0" y="30.0" font-size="14.5" fill="#7049d0" text-anchor="start" font-weight="600">Pests arrive from</text>
+<text x="540.0" y="49.0" font-size="14.5" fill="#7049d0" text-anchor="start" font-weight="600">another plant</text>
+<text x="499.0" y="77.0" font-size="13.5" fill="#1f2a3a" text-anchor="start" font-weight="600">Plant:</text>
+<text x="541.3" y="77.0" font-size="13.5" fill="#1f2a3a" text-anchor="start">Rose on the balcony</text>
+<rect x="495" y="90" width="232" height="126" rx="9" fill="#fff" stroke="#dbe1ea" stroke-width="1.2"/>
+<path d="M495 187 H727 V207 Q727 216 718 216 H504 Q495 216 495 207Z" fill="#dbe5fd"/>
+<text x="506.0" y="206.5" font-size="13.5" fill="#3a62d0" text-anchor="start">Looks like:</text>
+<text x="579.4" y="206.5" font-size="13.5" fill="#3a62d0" text-anchor="start" font-weight="600">dusty leaves</text>
+<text x="506.0" y="111.0" font-size="13.5" fill="#5d6679" text-anchor="start">did</text>
+<text x="544" y="111.0" font-size="13" fill="#1b2333">wiped the leaves</text>
+<text x="506.0" y="132.5" font-size="13.5" fill="#5d6679" text-anchor="start">sees</text>
+<text x="544" y="132.5" font-size="13" fill="#3a62d0">pale dots on top,</text>
+<text x="544" y="154.0" font-size="13" fill="#3a62d0">a little dust</text>
+<text x="506.0" y="175.5" font-size="13.5" fill="#5d6679" text-anchor="start">says</text>
+<text x="544.0" y="175.5" font-size="13.5" fill="#1f2a3a" text-anchor="start" font-style="italic">“It only needs a clean.”</text>
+<circle cx="512" cy="239" r="9" fill="#7049d0"/>
+<text x="512.0" y="244.0" font-size="13.5" fill="#fff" text-anchor="middle" font-weight="600">?</text>
+<text x="529.0" y="244.0" font-size="14" fill="#7049d0" text-anchor="start" font-weight="600">Are the dots only dust?</text>
+<rect x="495" y="262" width="232" height="126" rx="9" fill="#fff" stroke="#dbe1ea" stroke-width="1.2"/>
+<path d="M495 359 H727 V379 Q727 388 718 388 H504 Q495 388 495 379Z" fill="#0c8070"/>
+<text x="506.0" y="378.5" font-size="13.5" fill="#fff" text-anchor="start">Really:</text>
+<text x="554.0" y="378.5" font-size="13.5" fill="#fff" text-anchor="start" font-weight="600">they are mite bites</text>
+<rect x="495" y="404" width="232" height="124" rx="9" fill="#fff" stroke="#0c8070" stroke-width="1.8"/>
+<text x="506.0" y="425.0" font-size="13.5" fill="#0c8070" text-anchor="start">This week:</text>
+<text x="579.7" y="425.0" font-size="13.5" fill="#0c8070" text-anchor="start" font-weight="600">keep them apart</text>
+<rect x="744" y="8" width="250" height="529" rx="14" fill="#fff0f3" stroke="#fff0f3" stroke-width="0"/>
+<rect x="755" y="21" width="34" height="22" rx="11" fill="#cf3659" stroke="#cf3659" stroke-width="0"/>
+<text x="772.0" y="37.0" font-size="13.5" fill="#fff" text-anchor="middle" font-weight="600">P3</text>
+<text x="798.0" y="30.0" font-size="14.5" fill="#cf3659" text-anchor="start" font-weight="600">All signs look good,</text>
+<text x="798.0" y="49.0" font-size="14.5" fill="#cf3659" text-anchor="start" font-weight="600">but the pot is full</text>
+<text x="757.0" y="77.0" font-size="13.5" fill="#1f2a3a" text-anchor="start" font-weight="600">Plant:</text>
+<text x="799.3" y="77.0" font-size="13.5" fill="#1f2a3a" text-anchor="start">Fern in the hallway</text>
+<rect x="753" y="90" width="232" height="126" rx="9" fill="#fff" stroke="#dbe1ea" stroke-width="1.2"/>
+<path d="M753 187 H985 V207 Q985 216 976 216 H762 Q753 216 753 207Z" fill="#dbe5fd"/>
+<text x="764.0" y="206.5" font-size="13.5" fill="#3a62d0" text-anchor="start">Looks like:</text>
+<text x="837.4" y="206.5" font-size="13.5" fill="#3a62d0" text-anchor="start" font-weight="600">a healthy plant</text>
+<text x="764.0" y="111.0" font-size="13.5" fill="#5d6679" text-anchor="start">did</text>
+<text x="802" y="111.0" font-size="13" fill="#1b2333">watered and fed it</text>
+<text x="802" y="132.5" font-size="13" fill="#1b2333">turned it to the light</text>
+<text x="764.0" y="154.0" font-size="13.5" fill="#5d6679" text-anchor="start">sees</text>
+<text x="802" y="154.0" font-size="13" fill="#3a62d0">green leaves</text>
+<text x="764.0" y="175.5" font-size="13.5" fill="#5d6679" text-anchor="start">says</text>
+<text x="802.0" y="175.5" font-size="13.5" fill="#1f2a3a" text-anchor="start" font-style="italic">“It is doing well.”</text>
+<circle cx="770" cy="239" r="9" fill="#cf3659"/>
+<text x="770.0" y="244.0" font-size="13.5" fill="#fff" text-anchor="middle" font-weight="600">?</text>
+<text x="787.0" y="244.0" font-size="14" fill="#cf3659" text-anchor="start" font-weight="600">Is there room to grow?</text>
+<path d="M957 103 L962 103 L962 179 L957 179" fill="none" stroke="#3a62d0" stroke-width="1.6"/>
+<text transform="translate(977 141) rotate(-90)" font-size="13" font-weight="600" fill="#3a62d0" text-anchor="middle">all agree</text>
+<rect x="753" y="262" width="232" height="126" rx="9" fill="#fff" stroke="#dbe1ea" stroke-width="1.2"/>
+<path d="M753 359 H985 V379 Q985 388 976 388 H762 Q753 388 753 379Z" fill="#0c8070"/>
+<text x="764.0" y="378.5" font-size="13.5" fill="#fff" text-anchor="start">Really:</text>
+<text x="812.0" y="378.5" font-size="13.5" fill="#fff" text-anchor="start" font-weight="600">the roots have no room</text>
+<rect x="753" y="404" width="232" height="124" rx="9" fill="#fff" stroke="#0c8070" stroke-width="1.8"/>
+<text x="764.0" y="425.0" font-size="13.5" fill="#0c8070" text-anchor="start">This spring:</text>
+<text x="844.0" y="425.0" font-size="13.5" fill="#0c8070" text-anchor="start" font-weight="600">find the cause</text>
+<g transform="translate(282 300) scale(1.6)" fill="#fff" stroke="#b06600" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M0 -11 C5 -4 8 0 8 4 A8 8 0 0 1 -8 4 C-8 0 -5 -4 0 -11Z"/></g>
+<text x="291.0" y="346.0" font-size="13.5" fill="#b06600" text-anchor="middle">daily water</text>
+<path d="M312 300 L390 300" fill="none" stroke="#b06600" stroke-width="2.8"/>
+<path d="M390 300 L381.8 296.3 L381.8 303.7Z" fill="#b06600"/>
+<text x="352.0" y="291.0" font-size="15" fill="#b06600" text-anchor="middle" font-weight="600">floods</text>
+<g transform="translate(420 300) scale(1.5)" fill="#fff" stroke="#0c8070" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M0 -11 V11 M0 -5 C-4 -4 -8 0 -9 6 M0 -5 C4 -4 8 0 9 6 M0 2 C-2 4 -4 7 -4 10 M0 2 C2 4 4 7 4 10" fill="none"/></g>
+<path d="M405 285 L435 315" fill="none" stroke="#d03a5c" stroke-width="3"/>
+<path d="M435 285 L405 315" fill="none" stroke="#d03a5c" stroke-width="3"/>
+<text x="420.0" y="346.0" font-size="13.5" fill="#5d6679" text-anchor="middle">the roots</text>
+<g transform="translate(532 300) scale(1)" fill="#fff" stroke="#0c8070" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M-11 4 H11 L8 17 H-8Z"/><path d="M0 4 V-12" fill="none"/><path d="M0 -4 C-4 -14 -14 -14 -17 -12 C-15 -4 -8 -1 0 -4Z"/><path d="M0 -9 C3 -20 12 -22 17 -20 C16 -11 9 -6 0 -9Z"/></g>
+<text x="532.0" y="346.0" font-size="13.5" fill="#5d6679" text-anchor="middle">new plant</text>
+<path d="M564 300 L668 300" fill="none" stroke="#7049d0" stroke-width="2.8"/>
+<path d="M668 300 L659.8 296.3 L659.8 303.7Z" fill="#7049d0"/>
+<g transform="translate(614 285) scale(1)" fill="#fff" stroke="#d03a5c" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><g transform="scale(.8)"><ellipse rx="6" ry="8"/><path d="M0 -8 V8 M-6 -3 L-11 -6 M-6 1 H-11 M-6 4 L-10 8 M6 -3 L11 -6 M6 1 H11 M6 4 L10 8 M-2 -8 L-4 -12 M2 -8 L4 -12" fill="none"/></g></g>
+<text x="616.0" y="346.0" font-size="13.5" fill="#d03a5c" text-anchor="middle">mites</text>
+<g transform="translate(692 300)" fill="#fff" stroke="#d03a5c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M-10 9 C-12 -5 0 -11 11 -10 C12 2 4 11 -7 6 M-10 9 L3 -3"/></g>
+<text x="694.0" y="346.0" font-size="13.5" fill="#d03a5c" text-anchor="middle">the rose</text>
+<g transform="translate(788 300)" fill="#fff" stroke="#98a2b3" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M-12 7 C-9 -3 -4 -8 0 -8 C4 -8 9 -3 12 7Z M-4 1 h.1 M3 -1 h.1 M1 4 h.1"/></g>
+<text x="793.0" y="346.0" font-size="13.5" fill="#5d6679" text-anchor="middle">new soil</text>
+<path d="M806 300 L848 300" fill="none" stroke="#98a2b3" stroke-width="1.8" stroke-dasharray="4 4"/>
+<path d="M820 293 L834 307" fill="none" stroke="#d03a5c" stroke-width="3"/>
+<path d="M834 293 L820 307" fill="none" stroke="#d03a5c" stroke-width="3"/>
+<text x="827.0" y="285.0" font-size="13.5" fill="#d03a5c" text-anchor="middle" font-weight="600">none</text>
+<g transform="translate(870 300) scale(1)" fill="#fff" stroke="#d03a5c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M-15 -12 H15 L11 17 H-11Z M-17 -17 H17 V-11 H-17Z"/><path d="M-6 -6 C-9 2 -3 4 -6 12 M0 -6 C4 0 -4 6 0 12 M6 -6 C3 2 9 4 6 12" fill="none"/></g>
+<text x="872.0" y="346.0" font-size="13.5" fill="#d03a5c" text-anchor="middle">full pot</text>
+<path d="M890 300 L918 300" fill="none" stroke="#d03a5c" stroke-width="2.8"/>
+<path d="M918 300 L909.8 296.3 L909.8 303.7Z" fill="#d03a5c"/>
+<g transform="translate(950 300) scale(1)" fill="#fff" stroke="#0c8070" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M-11 4 H11 L8 17 H-8Z"/><path d="M0 4 V-12" fill="none"/><path d="M0 -4 C-4 -14 -14 -14 -17 -12 C-15 -4 -8 -1 0 -4Z"/><path d="M0 -9 C3 -20 12 -22 17 -20 C16 -11 9 -6 0 -9Z"/></g>
+<text x="950.0" y="346.0" font-size="13.5" fill="#5d6679" text-anchor="middle">the fern</text>
+<rect x="242" y="443" width="130" height="44" rx="8" fill="#e4f5f1" stroke="#e4f5f1" stroke-width="0"/>
+<text x="249.0" y="461.0" font-size="13.5" fill="#1f2a3a" text-anchor="start" font-style="italic">“Let the soil</text>
+<text x="249.0" y="478.0" font-size="13.5" fill="#1f2a3a" text-anchor="start" font-style="italic">dry out first”</text>
+<path d="M375 465 L386 465" fill="none" stroke="#0c8070" stroke-width="2.2"/>
+<path d="M386 465 L377.8 461.3 L377.8 468.7Z" fill="#0c8070"/>
+<g transform="translate(406 468) scale(0.8)" fill="#fff" stroke="#3a62d0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M-11 4 H11 L8 17 H-8Z"/><path d="M0 4 V-12" fill="none"/><path d="M0 -4 C-4 -14 -14 -14 -17 -12 C-15 -4 -8 -1 0 -4Z"/><path d="M0 -9 C3 -20 12 -22 17 -20 C16 -11 9 -6 0 -9Z"/></g>
+<path d="M426 465 L436 465" fill="none" stroke="#3a62d0" stroke-width="2"/>
+<path d="M436 465 L427.8 461.3 L427.8 468.7Z" fill="#3a62d0"/>
+<g transform="translate(451 465) scale(1.1)" fill="#fff" stroke="#0c8070" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M0 -11 V11 M0 -5 C-4 -4 -8 0 -9 6 M0 -5 C4 -4 8 0 9 6 M0 2 C-2 4 -4 7 -4 10 M0 2 C2 4 4 7 4 10" fill="none"/></g>
+<text x="353.0" y="517.0" font-size="13.5" fill="#5d6679" text-anchor="middle">healthy roots grow back</text>
+<g transform="translate(532 465) scale(1)" fill="#fff" stroke="#0c8070" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M-11 4 H11 L8 17 H-8Z"/><path d="M0 4 V-12" fill="none"/><path d="M0 -4 C-4 -14 -14 -14 -17 -12 C-15 -4 -8 -1 0 -4Z"/><path d="M0 -9 C3 -20 12 -22 17 -20 C16 -11 9 -6 0 -9Z"/></g>
+<path d="M562 465 L608 465" fill="none" stroke="#7049d0" stroke-width="2.8"/>
+<path d="M608 465 L599.8 461.3 L599.8 468.7Z" fill="#7049d0"/>
+<g transform="translate(583 450) scale(1)" fill="#fff" stroke="#d03a5c" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><g transform="scale(.8)"><ellipse rx="6" ry="8"/><path d="M0 -8 V8 M-6 -3 L-11 -6 M-6 1 H-11 M-6 4 L-10 8 M6 -3 L11 -6 M6 1 H11 M6 4 L10 8 M-2 -8 L-4 -12 M2 -8 L4 -12" fill="none"/></g></g>
+<g transform="translate(632 465) scale(1)" fill="#d03a5c" stroke="#d03a5c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M-8 -20 H8 L20 -8 V8 L8 20 H-8 L-20 8 V-8Z"/></g>
+<text x="632.0" y="470.0" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600">STOP</text>
+<path d="M656 465 L682 465" fill="none" stroke="#98a2b3" stroke-width="1.8" stroke-dasharray="4 4"/>
+<g transform="translate(692 465)" fill="#fff" stroke="#98a2b3" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M-10 9 C-12 -5 0 -11 11 -10 C12 2 4 11 -7 6 M-10 9 L3 -3"/></g>
+<text x="611.0" y="517.0" font-size="13.5" fill="#5d6679" text-anchor="middle">the mites cannot spread</text>
+<rect x="760" y="437.5" width="78" height="17" rx="4" fill="#fff" stroke="#dbe1ea" stroke-width="1.2"/>
+<text x="768.0" y="450.5" font-size="12.5" fill="#1f2a3a" text-anchor="start">pot 1</text>
+<g transform="translate(825 446) scale(0.7)" fill="none" stroke="#0c8070" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M-6 0 L-1.5 5 L7 -6"/></g>
+<rect x="760" y="456.5" width="78" height="17" rx="4" fill="#fff7e8" stroke="#b06600" stroke-width="1.8"/>
+<text x="768.0" y="469.5" font-size="12.5" fill="#1f2a3a" text-anchor="start" font-weight="600">pot 2</text>
+<path d="M821.5 460.5 L830.5 469.5" fill="none" stroke="#d03a5c" stroke-width="2.4"/>
+<path d="M830.5 460.5 L821.5 469.5" fill="none" stroke="#d03a5c" stroke-width="2.4"/>
+<rect x="760" y="475.5" width="78" height="17" rx="4" fill="#fff" stroke="#dbe1ea" stroke-width="1.2"/>
+<text x="768.0" y="488.5" font-size="12.5" fill="#1f2a3a" text-anchor="start">pot 3</text>
+<g transform="translate(825 484) scale(0.7)" fill="none" stroke="#0c8070" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M-6 0 L-1.5 5 L7 -6"/></g>
+<path d="M842 465 L860 465" fill="none" stroke="#0c8070" stroke-width="2.2"/>
+<path d="M860 465 L851.8 461.3 L851.8 468.7Z" fill="#0c8070"/>
+<rect x="863" y="442" width="114" height="46" rx="8" fill="#e4f5f1" stroke="#e4f5f1" stroke-width="0"/>
+<text x="871.0" y="461.0" font-size="14" fill="#1f2a3a" text-anchor="start">The pot is</text>
+<text x="871.0" y="479.0" font-size="13.5" fill="#d03a5c" text-anchor="start" font-weight="600">too small</text>
+<text x="869.0" y="517.0" font-size="13.5" fill="#5d6679" text-anchor="middle">move it to a bigger pot</text></svg>
